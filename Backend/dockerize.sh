@@ -10,6 +10,7 @@ SERVICES=(
   "threadly-order-and-cart-management"
   "threadly-product-service"
   "threadly-service-discovery"
+  "threadly-payment"
 )
 
 for SERVICE in "${SERVICES[@]}"; do
